@@ -1,4 +1,3 @@
-
 <img src="readme_preview.gif" width="100%" alt="Miaoxii animated intro">
 
 <div align="center">
@@ -124,6 +123,43 @@
 
 <hr>
 
+<!-- Projects -->
+
+<div align="center">
+
+  <h3>🚀 My Projects</h3>
+
+  <table>
+    <tr>
+      <td align="center"><strong>Puzzle Path</strong></td>
+      <td align="center">
+        <a href="https://puzzle-path.vercel.app/">
+          <img src="https://img.shields.io/badge/Live-Preview-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white" alt="Puzzle Path Live Preview">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Floral Vale</strong></td>
+      <td align="center">
+        <a href="https://miaoxii.github.io/Floral-Vale/">
+          <img src="https://img.shields.io/badge/Live-Preview-b388ff?style=for-the-badge&logo=github&logoColor=white" alt="Floral Vale Live Preview">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>T3</strong></td>
+      <td align="center">
+        <a href="https://t3-tictactoe.vercel.app/">
+          <img src="https://img.shields.io/badge/Live-Preview-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white" alt="Tic Tac Toe Live Preview">
+        </a>
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+<hr>
+
 <!-- GitHub Stats -->
 
 <div align="center">
@@ -178,8 +214,6 @@
 <!-- Contribution Graph -->
 
 <div align="center">
-
-  
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jattu8602/jattu8602/output/pacman-contribution-graph-dark.svg">
