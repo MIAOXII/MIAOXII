@@ -49,9 +49,9 @@
     <img src="https://img.shields.io/badge/Portfolio-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
 
-  <a href="https://github.com/MIAOXII">
-    <img src="https://img.shields.io/badge/GitHub-b388ff?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  
+     
+  
 
   <a href="https://www.instagram.com/miaoxiicode/">
     <img src="https://img.shields.io/badge/Instagram-ff8fc7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
