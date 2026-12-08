@@ -39,6 +39,28 @@
   <img src="https://img.shields.io/github/followers/MIAOXII?label=Followers&style=for-the-badge&color=b388ff" alt="GitHub Followers">
   <img src="https://img.shields.io/github/stars/MIAOXII?style=for-the-badge&logo=github&label=Total%20Stars&color=ff8fc7" alt="Total Stars">
 
+  <br><br>
+
+  <!-- Social Links -->
+
+  <h3>Find Me Around the Web ♡</h3>
+
+  <a href="https://miaoxii.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+
+  <a href="https://github.com/MIAOXII">
+    <img src="https://img.shields.io/badge/GitHub-b388ff?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+
+  <a href="https://www.instagram.com/miaoxiicode/">
+    <img src="https://img.shields.io/badge/Instagram-ff8fc7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+
+  <a href="https://x.com/miaoxiicode">
+    <img src="https://img.shields.io/badge/X-b388ff?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+
 </div>
 
 <br>
@@ -149,9 +171,7 @@
     <tr>
       <td align="center"><strong>T3</strong></td>
       <td align="center">
-        <a href="https://t3-tictactoe.vercel.app/">
-          <img src="https://img.shields.io/badge/Live-Preview-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white" alt="Tic Tac Toe Live Preview">
-        </a>
+        <a href="https://t3-tictactoe.vercel.app/
       </td>
     </tr>
   </table>
@@ -160,111 +180,10 @@
 
 <hr>
 
-<!-- GitHub Stats -->
-
 <div align="center">
 
-  <h3>📊 GitHub Stats</h3>
+  <h3>♡ Thanks for Visiting! ♡</h3>
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MIAOXII&show_icons=true&theme=radical&hide_border=true&bg_color=00000000" alt="GitHub statistics">
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIAOXII&layout=compact&theme=radical&hide_border=true&bg_color=00000000" alt="Most used languages">
-
-  <br><br>
-
-  <img src="https://streak-stats.demolab.com?user=MIAOXII&theme=radical&hide_border=true&background=00000000" alt="GitHub contribution streak">
-
-</div>
-
-<hr>
-
-<!-- Achievements -->
-
-<div align="center">
-
-  <h3>🏆 GitHub Achievements</h3>
-
-  <img src="https://github-profile-trophy.vercel.app/?username=MIAOXII&theme=dracula&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub trophies">
-
-  <br><br>
-
-  <img src="https://img.shields.io/github/forks/MIAOXII?style=for-the-badge&logo=github&label=Total%20Forks&color=b388ff" alt="Total Forks">
-
-</div>
-
-<hr>
-
-<!-- Collaboration -->
-
-<div align="center">
-
-  <h3>🤝 Open to Collaboration</h3>
-
-  <p>
-    Always excited to connect, learn, share ideas,
-    and build something amazing together!
-  </p>
-
-  <img src="https://img.shields.io/badge/Open%20To-Collaboration-ff8fc7?style=for-the-badge&logo=github&logoColor=white" alt="Open to collaboration">
-
-</div>
-
-<hr>
-
-<!-- Contribution Graph -->
-
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jattu8602/jattu8602/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jattu8602/jattu8602/output/pacman-contribution-graph.svg">
-    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/jattu8602/jattu8602/output/pacman-contribution-graph.svg" width="100%">
-  </picture>
-
-</div>
-
-<hr>
-
-<!-- Connect -->
-
-<div align="center">
-
-  <h3>📫 Let's Connect</h3>
-
-  <a href="https://github.com/MIAOXII">
-    <img src="https://img.shields.io/badge/GitHub-MIAOXII-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-
-  <a href="https://linkedin.com/in/your-username">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-
-  <a href="mailto:your@email.com">
-    <img src="https://img.shields.io/badge/Email-Contact-ff8fc7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-
-  <a href="https://miaoxii.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-b388ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-
-  <br><br>
-
-  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=18&duration=3000&pause=1500&color=E0DFF1&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!+%E2%99%A1;Keep+coding%2C+keep+creating+%E2%9C%A8" alt="Thank you">
-
-</div>
-
-<br>
-
-<!-- Footer -->
-
-<div align="center">
-
-  <br>
-
-  <sub>Made with 💗 by <strong>Miaoxii</strong></sub>
-
-  <br><br>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:ff8fc7,100:b388ff&section=footer&reversal=true" width="100%" alt="Pink and lavender footer">
+  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=22&duration=2500&pause=2000&color=E0DFF1&center=true&vCenter=true&repeat=true&width=500&height=50&lines=Keep+learning%2C+keep+creating!;See+you+in+my+next+project+%E2%99%A1" alt="Goodbye message">
 
 </div>
