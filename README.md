@@ -1,9 +1,9 @@
-<img src="readme_preview.gif" width="100%" alt="Miaoxii animated intro banner">
+<img src="readme_preview.gif" width="100%" alt="Miaoxii frontend developer and UI/UX creator animated banner">
 
-<h1 align="center">MIAOXII | Frontend Developer, UI/UX Creator & AI Web App Builder</h1>
+<h1 align="center">Miaoxii | Frontend Developer, UI/UX Designer & Web App Developer</h1>
 
 <p align="center">
-  <strong>I build interactive, responsive and AI-powered web experiences that look great and feel effortless to use.</strong>
+  <strong>I build responsive, interactive and AI-powered web apps that look great and feel effortless to use.</strong>
   <br>
   HTML. CSS. JavaScript. Clean UI/UX. Smart web apps.
 </p>
@@ -52,37 +52,52 @@
 
 ## About Me
 
-I'm **Miaoxii**, a frontend developer and UI/UX creator who builds websites people actually enjoy using.
-
-My focus is simple: **great design, clean code and smart features**. I create responsive, fast and visually polished interfaces, and I'm passionate about adding **AI-powered functionality** that makes web apps more helpful, more interactive and more fun.
-
-I sweat the details most people skip: smooth interactions, thoughtful spacing, readable typography and layouts that look perfect on every screen, from a phone to a widescreen monitor.
+I'm **Miaoxii**, a frontend developer and UI/UX creator who builds websites people actually enjoy using. I turn ideas into fast, mobile-first web apps with **great design, clean code and smart features**, and I sweat the details: smooth interactions, thoughtful spacing and readable typography on every screen.
 
 ### What I Do
 
-- **Frontend development:** modern, mobile-first websites with HTML, CSS and JavaScript
+- **Frontend development:** responsive websites with HTML, CSS and JavaScript
 - **UI/UX design:** clean, intuitive interfaces designed around real users
-- **Interactive web experiences:** games, creative landing pages and animated interfaces
-- **AI-powered web apps:** smart, user-friendly apps that bring AI features into a polished frontend
-- **Deployment:** shipping projects live with Vercel, Netlify and GitHub Pages
+- **Web apps:** booking, food ordering, weather, quiz and productivity experiences
+- **AI-powered features:** bringing smart functionality into a polished frontend
+- **Deployment:** shipping live projects with Vercel, Netlify and GitHub Pages
 
 ### What I'm Working On
 
-- Building AI-powered web apps with clean, intuitive interfaces
-- Sharpening my JavaScript and frontend architecture with every project
-- Learning backend development (Node.js, PHP, MySQL) on my way to becoming a **full stack developer**
-- Growing a portfolio where good design meets solid engineering
+- Building AI-powered web apps with intuitive interfaces
+- Sharpening my JavaScript and frontend architecture
+- Learning Node.js, PHP and MySQL to become a **full stack developer**
 
-### What I Bring to a Project
+---
 
-- A design-first mindset: if it's confusing to use, it isn't finished
-- Responsive, accessible and performance-minded code
-- Fast learning, clear communication and attention to detail
-- Real, live, deployed projects you can click through right now
+## Featured Projects
 
-### Let's Build Something
+### ✈️ [Roam Reserve: Travel Booking Website](https://roamreserve.vercel.app/)
 
-Looking for a developer who cares about **how it looks, how it works and how smart it can be**? I'm open to collaboration, open source contributions and new opportunities. Let's connect.
+A travel booking concept to compare sample flights, hotels and tour packages, check date availability, estimate trips in PKR or USD and finish with a demo checkout.
+
+### 🍔 [Kababish: Online Food Ordering Website](https://kababishfood.vercel.app/)
+
+A food ordering demo for BBQ, biryani, burgers and pizza, with branch selection, dish customisation, a live cart, demo checkout and complaint form.
+
+### 🌦️ [Weatherly: Weather Forecast App](https://weatherlyforecast.vercel.app/)
+
+A weather dashboard with live conditions, hourly updates, a 7-day forecast, favourite places and a dark theme, powered by Open-Meteo.
+
+<div align="center">
+
+| More Projects | What it is | Live Demo |
+|:-------:|:-----------|:---------:|
+| **Quizly** | HTML, CSS, JavaScript and Git quizzes with timers and answer review | [![Quizly live demo](https://img.shields.io/badge/Live-Preview-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white)](https://quizlyweb.vercel.app/) |
+| **Taskora** | Task manager with a dashboard, Kanban board and calendar | [![Taskora live demo](https://img.shields.io/badge/Live-Preview-b388ff?style=for-the-badge&logo=vercel&logoColor=white)](https://taskoraweb.vercel.app/) |
+
+<br>
+
+<a href="https://miaoxii.vercel.app/">
+  <img src="https://img.shields.io/badge/See%20More%20Work-Portfolio-b388ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="See more work on the Miaoxii portfolio">
+</a>
+
+</div>
 
 ---
 
@@ -116,26 +131,6 @@ Looking for a developer who cares about **how it looks, how it works and how sma
 
 ---
 
-## Featured Projects
-
-<div align="center">
-
-| Project | What it is | Live Demo |
-|:-------:|:-----------|:---------:|
-| **Puzzle Path** | An interactive puzzle web experience | [![Live Preview](https://img.shields.io/badge/Live-Preview-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white)](https://puzzle-path.vercel.app/) |
-| **Floral Vale** | A responsive, floral-themed website | [![Live Preview](https://img.shields.io/badge/Live-Preview-b388ff?style=for-the-badge&logo=github&logoColor=white)](https://miaoxii.github.io/Floral-Vale/) |
-| **T3** | A Tic Tac Toe game built with JavaScript | [![Live Preview](https://img.shields.io/badge/Live-Preview-ff8fc7?style=for-the-badge&logo=vercel&logoColor=white)](https://t3-tictactoe.vercel.app/) |
-
-<br>
-
-<a href="https://miaoxii.vercel.app/">
-  <img src="https://img.shields.io/badge/See%20More%20Work-Portfolio-b388ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="See more work on the portfolio">
-</a>
-
-</div>
-
----
-
 ## GitHub Stats
 
 <div align="center">
@@ -151,22 +146,11 @@ Looking for a developer who cares about **how it looks, how it works and how sma
 
 ---
 
-## Open to Collaboration
-
-<div align="center">
-
-I'm always excited to connect, learn, share ideas and build something great together.
-Frontend, UI/UX or AI-powered web app idea? Let's talk.
-
-<img src="https://img.shields.io/badge/Open%20To-Collaboration-ff8fc7?style=for-the-badge&logo=github&logoColor=white" alt="Open to collaboration">
-
-</div>
-
----
-
 ## Let's Connect
 
 <div align="center">
+
+Have a frontend, UI/UX or web app idea? I'm open to collaboration, open source and new opportunities.
 
 <a href="https://miaoxii.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit-b388ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Miaoxii portfolio website">
@@ -186,10 +170,3 @@ Frontend, UI/UX or AI-powered web app idea? Let's talk.
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:ff8fc7,100:b388ff&section=footer&reversal=true" width="100%" alt="Pink and lavender footer">
 
 </div>
-
-<!--
-Keywords: Miaoxii, frontend developer, UI/UX designer, UI UX creator, web developer,
-HTML CSS JavaScript developer, responsive web design, interactive web experiences,
-AI-powered web apps, AI web app developer, mobile-first websites, portfolio,
-future full stack developer
--->
